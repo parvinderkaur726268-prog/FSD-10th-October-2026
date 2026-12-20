@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Page</title>
+</head>
+<body>
+
+    <header>
+        <h1>C. V. Raman Global University</h1>
+        <h2>Student Registration Form</h2>
+    </header>
+
+    <hr>
+
+    <section>
+        <form>
+
+            <!-- Full Name -->
+            <label for="fullname">Full Name:</label>
+            <input type="text"
+                   id="fullname"
+                   name="fullname"
+                   minlength="3"
+                   maxlength="30"
+                   required
+                   autofocus>
+            <br><br>
+
+            <!-- Email -->
+            <label for="email">Email:</label>
+            <input type="email"
+                   id="email"
+                   name="email"
+                   required>
+            <br><br>
+
+            <!-- Phone -->
+            <label for="phone">Phone:</label>
+            <input type="tel"
+                   id="phone"
+                   name="phone"
+                   pattern="[0-9]{10}"
+                   title="Enter exactly 10 digits"
+                   required>
+            <br><br>
+
+            <!-- Age -->
+            <label for="age">Age:</label>
+            <input type="number"
+                   id="age"
+                   name="age"
+                   min="16"
+                   max="40">
+            <br><br>
+
+            <!-- Date of Birth -->
+            <label for="dob">Date of Birth:</label>
+            <input type="date"
+                   id="dob"
+                   name="dob"
+                   min="1990-01-01"
+                   max="2010-12-31"
+                   required>
+            <br><br>
+
+            <!-- Course -->
+            <label for="course">Course:</label>
+            <select id="course" name="course" required>
+                <option value="">Select Course</option>
+                <option value="BCA">BCA</option>
+                <option value="BTech">B.Tech</option>
+                <option value="MCA">MCA</option>
+                <option value="MBA">MBA</option>
+            </select>
+            <br><br>
+
+            <!-- Agreement -->
+            <input type="checkbox"
+                   id="agreement"
+                   name="agreement"
+                   required>
+            <label for="agreement">I accept the rules</label>
+            <br><br>
+
+            <!-- Submit -->
+            <button type="submit">Submit</button>
+
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- Inline SVG -->
+    <h2>University Logo</h2>
+
+    <svg width="300" height="150"
+         xmlns="http://www.w3.org/2000/svg">
+
+        <!-- Rectangle -->
+        <rect x="10" y="10"
+              width="280" height="130"
+              fill="lightblue"
+              stroke="black"/>
+
+        <!-- Circle -->
+        <circle cx="150" cy="65"
+                r="30"
+                fill="yellow"
+                stroke="black"/>
+
+        <!-- Line -->
+        <line x1="30" y1="120"
+              x2="270" y2="120"
+              stroke="black"
+              stroke-width="3"/>
+
+        <text x="150" y="70"
+              text-anchor="middle"
+              font-size="12">
+            CVRU
+        </text>
+
+    </svg>
+
+</body>
+</html>
